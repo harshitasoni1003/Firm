@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="lang" role="group" aria-label="Language / भाषा"><button data-lang="en">English</button><button data-lang="hi" lang="hi">हिन्दी</button></div>
+  <h1 data-t="title"></h1>
+  <p data-t="sub"></p>
+  <label for="q" data-t="label"></label>
+  <div class="bar"><input id="q" type="search" autocomplete="off"><button id="mic" aria-label="Speak">🎤</button></div>
+  <p id="say" role="status"></p>
+</header>
+<main>
+  <div id="chips"></div>
+  <div class="filters">
+    <label for="state" data-t="state"></label><select id="state"></select>
+    <button id="lucky" data-t="lucky"></button>
+    <button id="clear" data-t="clear" hidden></button>
+  </div>
+  <p id="count" role="status"></p>
+  <ul id="results"></ul>
+  <button id="more" data-t="more"></button>
+  <div id="empty" hidden></div>
+</main>
+<script src="data.js"></script>
+<script src="search.js"></script>
+<script src="voice.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
